@@ -1,0 +1,2 @@
+ * [Type-Aware Transactions for Faster Concurrent Code](http://read.seas.harvard.edu/~kohler/pubs/herman16type-aware.pdf), EuroSys 2016
+ * [Optimizing Distributed Actor Systems for Dynamic Interactive Services](http://research.microsoft.com/pubs/263907/eurosys16loca_camera_ready.pdf), EuroSys 2016
